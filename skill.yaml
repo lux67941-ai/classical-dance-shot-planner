@@ -1,0 +1,5 @@
+name: "classical_dance_shot_planner"
+title: "Classical Dance Shot Planner"
+description: "Plan continuity-safe continuation shots for a classical dance short film"
+category: "Work and knowledge"
+include_in_prompt: true
